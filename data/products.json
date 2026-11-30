@@ -112,7 +112,7 @@
     "name_ar": "كاب هيرميس برتقالي و ابيض",
     "description_en": "Hermes cap in distinctive orange, with elegant white embroidery for the H logo in the front, with an off-white edge that adds a touch of luxury to the design. It is characterized by consistent details.",
     "description_ar": "كاب هيرميس باللون البرتقالي المميز، بتطريز أبيض أنيق لشعار H في الأمام، مع حافة باللون الأوف وايت تضيف لمسة فخامة للتصميم. يتميز بتفاصيل متناسقه .",
-    "price": 400,
+    "price": 350,
     "sale_price": null,
     "badge_en": "",
     "badge_ar": "",
@@ -280,7 +280,7 @@
     "name_ar": "جاكيت رجالي فاخر من Louis Vuitton باللون الأسود",
     "description_en": "It combines classic elegance and trendy details decorated with monogram pattern and LV's famous interlapping squares in black.",
     "description_ar": "يجمع بين الأناقة الكلاسيكية والتفاصيل العصرية مزين بنقشة المونوغرام والمربعات المتداخلة الشهيرة لـ LV باللون الأسود.",
-    "price": 3200,
+    "price": 2800,
     "sale_price": null,
     "badge_en": "",
     "badge_ar": "",
@@ -290,6 +290,9 @@
       "L"
     ],
     "image": "images/products/p-1795199701071.jpeg",
+    "images": [
+      "images/products/p-1795199701071.jpeg"
+    ],
     "visible": true
   },
   {
@@ -298,7 +301,7 @@
     "name_ar": "جاكيت إيطالي بيج كاجوال عالي الجودة",
     "description_en": "An Italian jacket with a modern and elegant design, combining practical and casual look made of lightweight and resistant fabric, ideal for moderate and light cold atmospheres.",
     "description_ar": "جاكيت ايطالي بتصميم عصري وأنيق، يجمع بين المظهر العملي والكاجوال مصنوع من قماش خفيف الوزن ومقاوم، مثالي للأجواء المعتدلة والباردة الخفيفة.",
-    "price": 2800,
+    "price": 2400,
     "sale_price": null,
     "badge_en": "",
     "badge_ar": "",
@@ -308,6 +311,9 @@
       "Xl"
     ],
     "image": "images/products/p-1795199242759.jpg",
+    "images": [
+      "images/products/p-1795199242759.jpg"
+    ],
     "visible": true
   },
   {
@@ -316,7 +322,7 @@
     "name_ar": "جاكيت إيطالي كاجوال خفيف رمادي فاتح",
     "description_en": "An Italian jacket with a modern and distinctive design that combines sporty character and everyday casual elegance, in a light gray color that is easy to coordinate.",
     "description_ar": "جاكيت إيطالي بتصميم عصري ومميز يجمع بين الطابع الرياضي والأناقة الكاجوال اليومية، بلون رمادي فاتح (Light Gray) يسهل تنسيقه.",
-    "price": 2800,
+    "price": 2400,
     "sale_price": null,
     "badge_en": "",
     "badge_ar": "",
@@ -326,6 +332,9 @@
       "2xl"
     ],
     "image": "images/products/p-1795199069953.jpeg",
+    "images": [
+      "images/products/p-1795199069953.jpeg"
+    ],
     "visible": true
   },
   {
@@ -334,7 +343,7 @@
     "name_ar": "جاكت ديور رجالي دبل فيس بتصميم عصري.",
     "description_en": "Double face jacket with a modern design that combines luxury and practicality in one piece.",
     "description_ar": "جاكيت دبل فيس بتصميم عصري يجمع بين الفخامة والعملية في قطعة واحدة!\nيمنحك هذا الجاكيت حرية تغيير إطلالتك بكل سهولة؛ وجه أسود أنيق بنقشة بارزة متداخلة مع لمسات معدنية راقية وأزرار أنيقة على الجيوب، ووجه آخر باللون الأسود المزدان بنقشة أبيض وأسود جريئة تمنحك حضوراً لافتاً ومميزاً. مزوّد بسحّاب أمامي عملي وأساور وحافة مطاطية مريحة تحافظ على ثباته وأناقته في مختلف الأجواء والخروجات.",
-    "price": 3500,
+    "price": 2900,
     "sale_price": null,
     "badge_en": "",
     "badge_ar": "",
@@ -344,6 +353,9 @@
       "M"
     ],
     "image": "images/products/p-1795198379322.png",
+    "images": [
+      "images/products/p-1795198379322.png"
+    ],
     "visible": true
   },
   {
@@ -352,7 +364,7 @@
     "name_ar": "جاكت رجالي بتصميم رياضي عصري باللون الأسود",
     "description_en": "It features phosphor green details and elegant white touches on the shoulders, with a high collar and a hidden front zipper for a more elegant look.",
     "description_ar": "يتميز بتفاصيل خضراء فوسفورية ولمسات بيضاء أنيقة على الأكتاف، مع ياقة عالية وسوستة أمامية مخفية لمظهر أكثر أناقة.",
-    "price": 1700,
+    "price": 1500,
     "sale_price": null,
     "badge_en": "",
     "badge_ar": "",
@@ -362,6 +374,9 @@
       "Xl"
     ],
     "image": "images/products/p-1795198222840.jpeg",
+    "images": [
+      "images/products/p-1795198222840.jpeg"
+    ],
     "visible": true
   },
   {
@@ -388,7 +403,7 @@
     "name_ar": "جاكيت بومبر زيتي بتفاصيل عسكرية.",
     "description_en": "Elevate your casual winter look with this bomber jacket, which features a modern military-inspired design drawn from classic pilot styles. The jacket is crafted with a glossy, wind-resistant outer shell in an attractive olive-green hue, complemented by details that lend it a unique yet functional appeal.",
     "description_ar": "ارتقِ بإطلالتك الشتوية والكاجوال مع هذا الجاكيت البومبر المصمم بلمسة عسكرية عصرية مستوحاة من ستايل الطيارين الكلاسيكي. يتميز الجاكيت بخامة خارجية لامعة ومقاومة للرياح باللون الزيتي الجذاب، مع تفاصيل تمنحه طابعاً فريداً وعملياً في نفس الوقت.",
-    "price": 3200,
+    "price": 2900,
     "sale_price": null,
     "badge_en": "",
     "badge_ar": "",
@@ -398,6 +413,9 @@
       "L"
     ],
     "image": "images/products/p-1795109686491.png",
+    "images": [
+      "images/products/p-1795109686491.png"
+    ],
     "visible": true
   },
   {
@@ -442,7 +460,7 @@
     "name_ar": "ڤيست منفوخ مموه للرجال",
     "description_en": "Men’s Puffer Vest in Camouflage Print (Grey and Black)\nA practical and stylish winter vest, specially designed to provide warmth and flexibility on cold days. It features a functional hooded design with a zipper, a full-length front zipper, and convenient side pockets—also equipped with zippers. Perfect for layering over a hoodie or sweatshirt for a modern, casual look.",
     "description_ar": "فست رجالي منفوخ بنقشة مموه (رمادي وأسود)\nفست شتوي عملي وأنيق، مصمم خصيصاً ليمنحك الدفء والمرونة في الأيام الباردة. يأتي مع كابيشو عملي ب سحاب، وسحاب أمامي كامل، وجيوب جانبية مريحة وب سحاب. مثالي للتنسيق مع الهودي أو السويت شيرت لإطلالة كاجوال عصرية.",
-    "price": 1700,
+    "price": 1400,
     "sale_price": null,
     "badge_en": "",
     "badge_ar": "",
@@ -452,6 +470,9 @@
       "XL"
     ],
     "image": "images/products/p-1795109527546.jpg",
+    "images": [
+      "images/products/p-1795109527546.jpg"
+    ],
     "visible": true
   }
 ]
