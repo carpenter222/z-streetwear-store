@@ -1495,8 +1495,30 @@ footer {
     nav { display: none; }
     .hero { height: 540px; }
     h1 { font-size: 50px; }
-    .products-grid { grid-template-columns: 1fr; }
-    .collections-grid { grid-template-columns: 1fr; }
+    /* two products per row on phones (compact cards) */
+    .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .product-image-wrap { height: auto; aspect-ratio: 4 / 5; }
+    .product-image[src$=".png"], .product-image[src$=".webp"] { padding: 8px; }
+    .product-details { padding: 10px; }
+    .product-title, [dir="rtl"] .product-title { font-size: 14px; margin: 4px 0 6px; }
+    .product-desc { display: none; }
+    .product-category-tag { font-size: 9px; letter-spacing: 1px; }
+    .product-pricing { gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+    .current-price { font-size: 14px; }
+    .original-price { font-size: 11px; }
+    .product-badge { top: 8px; left: 8px; font-size: 7px; padding: 4px 6px; }
+    [dir="rtl"] .product-badge { right: 8px; left: auto; font-size: 9px; }
+    .size-selector { gap: 4px; }
+    .size-chip { padding: 5px 7px; }
+    .btn-add-bag { padding: 10px 6px; margin-top: 8px; font-size: 9px; letter-spacing: 1px; }
+    [dir="rtl"] .btn-add-bag { font-size: 11px; }
+    .product-card:hover { transform: none; }
+    .collections-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .collection-img { height: auto; aspect-ratio: 1 / 1; }
+    .collection-img img[src$=".png"], .collection-img img[src$=".webp"] { padding: 8px; }
+    .collection-info { padding: 10px; }
+    .collection-info span, [dir="rtl"] .collection-info span { font-size: 13px; letter-spacing: 0.5px; }
+    .collection-arrow { font-size: 14px; }
     .perks-bar { grid-template-columns: 1fr; gap: 20px; }
     .form-grid { grid-template-columns: 1fr; }
     .form-group.full { grid-column: span 1; }
