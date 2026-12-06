@@ -1,5 +1,29 @@
 [
   {
+    "id": 26,
+    "name_en": "Men's black sweatshirt🖤",
+    "name_ar": "سويت شيرت رجالي باللون الأسود🖤",
+    "description_en": "Men's sweatshirt in black with a luxurious and modern design, featuring repeated prominent patterns on the upper chest with a distinctive design, with an elegant metal logo that adds a touch of luxury.\n\n* Color: Black (Black)\n\nDesign: Luxury Streetwear\n\n* Details: Prominent patterns and metal logo\n\n* Neck, bracelets and ribbed lower edge\n\n* Suitable for casual views and youth style.",
+    "description_ar": "سويت شيرت رجالي باللون الأسود بتصميم فاخر وعصري، يتميز بنقوش بارزة متكررة على الجزء العلوي من الصدر بتصميم مميز، مع لوجو معدني أنيق يضيف لمسة من الفخامة.\n\n* اللون: أسود (Black)\n* التصميم: Luxury Streetwear\n* التفاصيل: نقوش بارزة وشعار معدني\n* رقبة وأساور وحافة سفلية مضلعة\n* مناسب للإطلالات الكاجوال والستايل الشبابي.",
+    "price": 900,
+    "sale_price": null,
+    "badge_en": "",
+    "badge_ar": "",
+    "category": "sweatshirts",
+    "section": "featured",
+    "sizes": [
+      "XL"
+    ],
+    "image": "images/products/p-1796553209144-0.jpg",
+    "images": [
+      "images/products/p-1796553209144-0.jpg",
+      "images/products/p-1796553211955-1.jpg",
+      "images/products/p-1796553244346-2.jpg",
+      "images/products/p-1796553249471-3.jpg"
+    ],
+    "visible": true
+  },
+  {
     "id": 25,
     "name_en": "Men's brown sweatshirt🤎",
     "name_ar": "سويت شيرت رجالي بلون بني🤎",
