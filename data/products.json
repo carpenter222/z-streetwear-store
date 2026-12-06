@@ -1,5 +1,29 @@
 [
   {
+    "id": 25,
+    "name_en": "Men's brown sweatshirt🤎",
+    "name_ar": "سويت شيرت رجالي بلون بني🤎",
+    "description_en": "Men's sweatshirt in an elegant brown color with a simple and classy design, featuring a soft and comfortable luxury and prominent embroidery (Embossed) on the chest that gives it a distinctive touch.\n\n* Color: Brown (Brown)\n\nDesign: Classic Fit\n\n* Details: Prominent logo on the chest\n\n* Neck, bracelets and ribbed lower edge\n\n* Suitable for daily and casual views.",
+    "description_ar": "سويت شيرت رجالي بلون بني أنيق بتصميم بسيط وراقي، يتميز بخامة ناعمة ومريحة وتطريز بارز (Embossed) على الصدر يمنحه لمسة مميزة.\n\n* اللون: بني (Brown)\n* التصميم: Classic Fit\n* التفاصيل: لوجو بارز على الصدر\n* رقبة وأساور وحافة سفلية مضلعة\n* مناسب للإطلالات اليومية والكاجوال.",
+    "price": 900,
+    "sale_price": null,
+    "badge_en": "",
+    "badge_ar": "",
+    "category": "sweatshirts",
+    "section": "featured",
+    "sizes": [
+      "Xl"
+    ],
+    "image": "images/products/p-1796552914960-0.jpg",
+    "images": [
+      "images/products/p-1796552914960-0.jpg",
+      "images/products/p-1796552938748-2.jpg",
+      "images/products/p-1796552943017-1.jpg",
+      "images/products/p-1796552950844-3.jpg"
+    ],
+    "visible": true
+  },
+  {
     "id": 24,
     "name_en": "Black artificial leather Philipp cap.",
     "name_ar": "كاب Philipp أسود من الجلد الصناعي.",
