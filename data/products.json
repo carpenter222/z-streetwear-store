@@ -348,8 +348,8 @@
   },
   {
     "id": 10,
-    "name_en": "High Quality Italian Beige Casual Jacket",
-    "name_ar": "جاكيت إيطالي بيج كاجوال عالي الجودة",
+    "name_en": "Italian Beige Casual Jacket",
+    "name_ar": "جاكيت إيطالي بيج كاجوال",
     "description_en": "An Italian jacket with a modern and elegant design, combining practical and casual look made of lightweight and resistant fabric, ideal for moderate and light cold atmospheres.",
     "description_ar": "جاكيت ايطالي بتصميم عصري وأنيق، يجمع بين المظهر العملي والكاجوال مصنوع من قماش خفيف الوزن ومقاوم، مثالي للأجواء المعتدلة والباردة الخفيفة.",
     "price": 2400,
@@ -363,7 +363,8 @@
     ],
     "image": "images/products/p-1795199242759.jpg",
     "images": [
-      "images/products/p-1795199242759.jpg"
+      "images/products/p-1795199242759.jpg",
+      "images/products/p-1796553679128-0.jpg"
     ],
     "visible": true
   },
@@ -426,7 +427,10 @@
     ],
     "image": "images/products/p-1795198222840.jpeg",
     "images": [
-      "images/products/p-1795198222840.jpeg"
+      "images/products/p-1795198222840.jpeg",
+      "images/products/p-1796553721932-0.jpg",
+      "images/products/p-1796553727121-1.jpg",
+      "images/products/p-1796553737811-2.jpg"
     ],
     "visible": true
   },
@@ -507,8 +511,8 @@
   },
   {
     "id": 1,
-    "name_en": "MEN'S CAMO PUFFER VEST",
-    "name_ar": "ڤيست منفوخ مموه للرجال",
+    "name_en": "🩶MEN'S CAMO PUFFER VEST",
+    "name_ar": "ڤيست منفوخ مموه للرجال🩶",
     "description_en": "Men’s Puffer Vest in Camouflage Print (Grey and Black)\nA practical and stylish winter vest, specially designed to provide warmth and flexibility on cold days. It features a functional hooded design with a zipper, a full-length front zipper, and convenient side pockets—also equipped with zippers. Perfect for layering over a hoodie or sweatshirt for a modern, casual look.",
     "description_ar": "فست رجالي منفوخ بنقشة مموه (رمادي وأسود)\nفست شتوي عملي وأنيق، مصمم خصيصاً ليمنحك الدفء والمرونة في الأيام الباردة. يأتي مع كابيشو عملي ب سحاب، وسحاب أمامي كامل، وجيوب جانبية مريحة وب سحاب. مثالي للتنسيق مع الهودي أو السويت شيرت لإطلالة كاجوال عصرية.",
     "price": 1400,
@@ -522,7 +526,10 @@
     ],
     "image": "images/products/p-1795109527546.jpg",
     "images": [
-      "images/products/p-1795109527546.jpg"
+      "images/products/p-1795109527546.jpg",
+      "images/products/p-1796553768299-0.jpg",
+      "images/products/p-1796553774694-1.jpg",
+      "images/products/p-1796553780446-2.jpg"
     ],
     "visible": true
   }
