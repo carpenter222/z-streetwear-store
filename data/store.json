@@ -34,6 +34,11 @@
       "name_en": "BELTS",
       "name_ar": "أحزمة",
       "image": "images/z-belt-cut.png"
+    },
+    {
+      "slug": "scarves",
+      "name_en": "SCARVES",
+      "name_ar": "سكارفات"
     }
   ],
   "sections": [
