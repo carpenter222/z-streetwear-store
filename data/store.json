@@ -38,7 +38,8 @@
     {
       "slug": "scarves",
       "name_en": "SCARVES",
-      "name_ar": "سكارفات"
+      "name_ar": "سكارفات",
+      "image": "images/z-scarf-card.jpg"
     }
   ],
   "sections": [
