@@ -1,5 +1,47 @@
 [
   {
+    "id": 32,
+    "name_en": "Lv-style gold scarf🩶",
+    "name_ar": "سكارف ذاهبي بطراز Lv💛",
+    "description_en": "",
+    "description_ar": "",
+    "price": 450,
+    "sale_price": null,
+    "badge_en": "",
+    "badge_ar": "",
+    "category": "scarves",
+    "section": "featured",
+    "sizes": [
+      "One size"
+    ],
+    "image": "images/products/p-1797014644859-0.jpg",
+    "images": [
+      "images/products/p-1797014644859-0.jpg"
+    ],
+    "visible": true
+  },
+  {
+    "id": 31,
+    "name_en": "Lv-style lead scarf🩶",
+    "name_ar": "اسكارف رصاصي بطراز Lv🩶",
+    "description_en": "",
+    "description_ar": "",
+    "price": 450,
+    "sale_price": null,
+    "badge_en": "",
+    "badge_ar": "",
+    "category": "scarves",
+    "section": "featured",
+    "sizes": [
+      "One size"
+    ],
+    "image": "images/products/p-1797014540401-0.jpg",
+    "images": [
+      "images/products/p-1797014540401-0.jpg"
+    ],
+    "visible": true
+  },
+  {
     "id": 30,
     "name_en": "Black loisvtion baseball jacket🖤",
     "name_ar": "جاكت بيسبول loisvtion اسود🖤",
